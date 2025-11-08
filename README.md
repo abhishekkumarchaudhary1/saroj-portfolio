@@ -29,6 +29,41 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
+## Environment Variables
+
+Create a `.env.local` file in the root directory with the following variables:
+
+### Email Configuration (Required)
+```env
+EMAIL_USER=your-email@gmail.com
+EMAIL_PASS=your-app-password
+```
+
+### SMS Configuration (Optional - using Twilio)
+```env
+TWILIO_ACCOUNT_SID=your-twilio-account-sid
+TWILIO_AUTH_TOKEN=your-twilio-auth-token
+TWILIO_PHONE_NUMBER=+1234567890  # Your Twilio phone number (must be a number you own in Twilio)
+MY_PHONE_NUMBER=+919876543210     # Your mobile number to receive SMS (E.164 format)
+```
+
+### Setting up Twilio for SMS
+
+1. Sign up for a [Twilio account](https://www.twilio.com/try-twilio)
+2. Get your Account SID and Auth Token from the Twilio Console
+3. **Get a Twilio phone number** (this is important - you must purchase/get a phone number from Twilio):
+   - Go to Phone Numbers → Manage → Buy a number
+   - Select your country and choose a number
+   - Free trial accounts get a number for testing
+4. Add the credentials to your `.env.local` file
+
+**Important Notes:**
+- `TWILIO_PHONE_NUMBER` must be a phone number you own in your Twilio account (not your personal number)
+- `MY_PHONE_NUMBER` is your personal mobile number where you want to receive SMS notifications
+- Phone numbers should be in E.164 format (e.g., `+1234567890` or `+919876543210`)
+- The code automatically formats phone numbers, but ensure they start with `+` and country code
+- SMS functionality is optional. If Twilio credentials are not provided, the form will still work and send emails only.
+
 ## Deploy on Vercel
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.

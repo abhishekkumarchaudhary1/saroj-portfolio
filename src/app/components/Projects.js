@@ -25,7 +25,7 @@ export default function Projects() {
           transition={{ duration: 0.6 }}
         >
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">My Projects</h2>
-          <div className="w-20 h-1 bg-indigo-600 mx-auto mb-8"></div>
+          <div className="w-20 h-1 bg-teal-600 mx-auto mb-8"></div>
           <p className="text-lg text-gray-700 max-w-2xl mx-auto">
             Here are some of the projects I&apos;ve worked on. Each project has helped me grow as a developer and solve unique challenges.
           </p>
@@ -41,7 +41,7 @@ export default function Projects() {
           <div className="flex flex-wrap gap-2 sm:gap-4">
             <motion.button 
               onClick={() => setActiveFilter('all')} 
-              className={`px-4 py-2 rounded-md transition-colors ${activeFilter === 'all' ? 'bg-indigo-600 text-white' : 'bg-white text-gray-700 hover:bg-gray-100'}`}
+              className={`px-4 py-2 rounded-md transition-colors ${activeFilter === 'all' ? 'bg-teal-600 text-white' : 'bg-white text-gray-700 hover:bg-gray-100'}`}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
@@ -49,7 +49,7 @@ export default function Projects() {
             </motion.button>
             <motion.button 
               onClick={() => setActiveFilter('frontend')} 
-              className={`px-4 py-2 rounded-md transition-colors ${activeFilter === 'frontend' ? 'bg-indigo-600 text-white' : 'bg-white text-gray-700 hover:bg-gray-100'}`}
+              className={`px-4 py-2 rounded-md transition-colors ${activeFilter === 'frontend' ? 'bg-teal-600 text-white' : 'bg-white text-gray-700 hover:bg-gray-100'}`}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
@@ -57,7 +57,7 @@ export default function Projects() {
             </motion.button>
             <motion.button 
               onClick={() => setActiveFilter('backend')} 
-              className={`px-4 py-2 rounded-md transition-colors ${activeFilter === 'backend' ? 'bg-indigo-600 text-white' : 'bg-white text-gray-700 hover:bg-gray-100'}`}
+              className={`px-4 py-2 rounded-md transition-colors ${activeFilter === 'backend' ? 'bg-teal-600 text-white' : 'bg-white text-gray-700 hover:bg-gray-100'}`}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
@@ -65,7 +65,7 @@ export default function Projects() {
             </motion.button>
             <motion.button 
               onClick={() => setActiveFilter('fullstack')} 
-              className={`px-4 py-2 rounded-md transition-colors ${activeFilter === 'fullstack' ? 'bg-indigo-600 text-white' : 'bg-white text-gray-700 hover:bg-gray-100'}`}
+              className={`px-4 py-2 rounded-md transition-colors ${activeFilter === 'fullstack' ? 'bg-teal-600 text-white' : 'bg-white text-gray-700 hover:bg-gray-100'}`}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
@@ -91,15 +91,17 @@ export default function Projects() {
               transition={{ duration: 0.5, delay: index * 0.1 }}
               whileHover={{ y: -10 }}
             >
-              <div className="relative h-64 w-full">
-                <Image 
-                  src={project.image} 
-                  alt={project.title}
-                  fill
-                  className="object-contain"
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                />
-              </div>
+              {project.image && (
+                <div className="relative h-64 w-full">
+                  <Image 
+                    src={project.image} 
+                    alt={project.title}
+                    fill
+                    className="object-contain"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                  />
+                </div>
+              )}
               <div className="p-6">
                 <h3 className="font-bold text-xl mb-2 text-gray-900">{project.title}</h3>
                 <p className="text-gray-700 mb-4">{project.description}</p>
@@ -107,7 +109,7 @@ export default function Projects() {
                   {project.technologies.map((tech, index) => (
                     <motion.span 
                       key={index} 
-                      className="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs rounded-full"
+                      className="px-3 py-1 bg-teal-50 text-teal-700 text-xs rounded-full"
                       whileHover={{ scale: 1.1 }}
                     >
                       {tech}
@@ -122,7 +124,7 @@ export default function Projects() {
                       href={project.link} 
                       target="_blank" 
                       rel="noopener noreferrer" 
-                      className="text-indigo-600 hover:text-indigo-800 font-medium"
+                      className="text-teal-600 hover:text-teal-800 font-medium"
                       whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.95 }}
                     >

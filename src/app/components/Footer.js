@@ -6,7 +6,7 @@ import basicInfo from '../../data/basicInfo.json';
 
 export default function Footer() {
   const [currentYear, setCurrentYear] = useState(2023); // Provide a fallback value
-  const { name, github, linkedin, buyMeACoffee } = basicInfo.personalInfo;
+  const { name, github, linkedin } = basicInfo.personalInfo;
 
   // Move date calculation to useEffect to avoid hydration mismatch
   useEffect(() => {
@@ -26,7 +26,7 @@ export default function Footer() {
           >
             <h3 className="text-xl font-bold mb-4">
               {name.split(' ')[0]}
-              <span className="text-indigo-400">.</span>
+              <span className="text-teal-400">.</span>
             </h3>
             <p className="text-gray-400 mb-6 max-w-xs">
               Creating elegant solutions to complex problems through code and design.
@@ -56,21 +56,6 @@ export default function Footer() {
                   </svg>
                 </motion.a>
               </div>
-              {buyMeACoffee && buyMeACoffee !== "https://buymeacoffee.com/yourusername" && (
-                <motion.a
-                  href={buyMeACoffee}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-[#FFDD00] hover:bg-[#FFD700] text-gray-900 font-semibold py-2 px-4 rounded-lg transition-colors shadow-md hover:shadow-lg w-fit"
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                >
-                  <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M18.5 3H6c-1.1 0-2 .9-2 2v5.71c0 3.83 2.95 7.18 6.78 7.29 3.96.12 7.22-3.06 7.22-7v-1h.5c1.38 0 2.5-1.12 2.5-2.5S19.88 3 18.5 3zM16 5v3H6V5h10zm2.5 5H18V5h.5c.28 0 .5.22.5.5s-.22.5-.5.5zM4 19h16v2H4v-2z"/>
-                  </svg>
-                  <span className="text-sm">Buy me a coffee</span>
-                </motion.a>
-              )}
             </div>
           </motion.div>
           
@@ -110,19 +95,19 @@ export default function Footer() {
             <h3 className="text-lg font-semibold mb-4">Contact</h3>
             <ul className="space-y-3">
               <li className="flex items-start space-x-3">
-                <svg className="w-5 h-5 text-indigo-400 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <svg className="w-5 h-5 text-teal-400 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
                 </svg>
                 <span className="text-gray-400 text-sm sm:text-base break-all overflow-hidden">{basicInfo.personalInfo.email}</span>
               </li>
               <li className="flex items-start space-x-3">
-                <svg className="w-5 h-5 text-indigo-400 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <svg className="w-5 h-5 text-teal-400 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
                 </svg>
                 <span className="text-gray-400 text-sm sm:text-base overflow-hidden">{basicInfo.personalInfo.phone}</span>
               </li>
               <li className="flex items-start space-x-3">
-                <svg className="w-5 h-5 text-indigo-400 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <svg className="w-5 h-5 text-teal-400 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
                 </svg>

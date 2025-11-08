@@ -11,10 +11,10 @@ export default function About() {
 
   // Map skill categories to background colors
   const bgColors = {
-    'Frontend Development': 'bg-indigo-50',
-    'Backend Development': 'bg-blue-50',
-    'Tools & Technologies': 'bg-purple-50',
-    'Other': 'bg-pink-50'
+    'Frontend Development': 'bg-teal-50',
+    'Backend Development': 'bg-cyan-50',
+    'Tools & Technologies': 'bg-emerald-50',
+    'Other': 'bg-teal-50'
   };
 
   const fadeInUp = {
@@ -43,7 +43,7 @@ export default function About() {
           transition={{ duration: 0.6 }}
         >
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">About Me</h2>
-          <div className="w-20 h-1 bg-indigo-600 mx-auto"></div>
+          <div className="w-20 h-1 bg-teal-600 mx-auto"></div>
         </motion.div>
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">

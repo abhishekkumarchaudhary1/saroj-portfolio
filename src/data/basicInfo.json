@@ -1,128 +1,210 @@
 {
   "personalInfo": {
-    "name": "Abhishek Kumar Chaudhary",
+    "name": "Saroj Kumar",
     "title": "Full Stack Developer",
-    "email": "abhishek.chaudhary33@gmail.com",
-    "phone": "+91 9973964367",
-    "location": "New Delhi, India",
-    "bio": "Creating elegant solutions to complex problems through code and design. Let's build something amazing together.",
-    "github": "https://github.com/abhishekkumarchaudhary1",
-    "linkedin": "https://www.linkedin.com/in/abhishek-kumar-chaudhary-516431164",
-    "buyMeACoffee": "https://buymeacoffee.com/yourusername",
-    "profileImage": "/profile-image.jpg"
+    "email": "sarojkum822@gmail.com",
+    "phone": "+91 6205573763",
+    "location": "Bengaluru, Karnataka, India",
+    "bio": "Aspiring Full Stack Developer with a strong foundation in MERN and Java ecosystems. Skilled in designing scalable web applications, working with RESTful APIs, and managing databases. Passionate about clean code, performance optimization, and continuous learning.",
+    "github": "https://github.com/sarojkum822",
+    "linkedin": "https://www.linkedin.com/in/saroj-kumar-profile-linkdin/",
+    "leetcode": "https://leetcode.com/u/sarojkum822/",
+    "profileImage": "/profile-image.png"
   },
   "education": [
     {
-      "degree": "Master in Computer Applications",
-      "school": "AKTU, Lucknow",
-      "years": "2021-2023"
+      "degree": "Bachelor of Engineering in Information Science and Engineering",
+      "school": "CMR Institute of Technology",
+      "years": "2023",
+      "score": "CGPA: 6.6",
+      "location": "Bengaluru, India"
     },
     {
-      "degree": "Bachelor in Computer Applications",
-      "school": "CCS University, Meerut",
-      "years": "2017-2020"
+      "degree": "Higher Secondary",
+      "school": "G.A.J College of Toryahi",
+      "years": "2017",
+      "score": "65.5%",
+      "location": "Madhubani, India"
+    },
+    {
+      "degree": "Secondary",
+      "school": "Indian Public School",
+      "years": "2015",
+      "score": "CGPA: 9.0",
+      "location": "Madhubani, India"
     }
   ],
   "experience": [
     {
-      "title": "Software Developer",
-      "company": "IISERVZ",
-      "years": "Sept 2024 - Present",
-      "description": "Developing and maintaining web applications using React, Next.js, .NET, and SQL Server."
+      "title": "Web Development Intern",
+      "company": "Egg-Bucket (Kacklewalls Nutrition Pvt. Ltd.)",
+      "years": "Nov 2024 - May 2025",
+      "location": "Bengaluru, India",
+      "description": "Contributed to the development of both the admin dashboard and customer-facing web application. Built responsive pages with cart functionality and SKU support. Integrated Firebase for authentication and real-time sync. Developed live location fetching and order management modules."
     }
   ],
   "skills": {
     "categories": [
       {
+        "title": "Programming Languages",
+        "skills": [
+          {
+            "name": "JavaScript (ES6+)",
+            "level": 90
+          },
+          {
+            "name": "Java",
+            "level": 85
+          },
+          {
+            "name": "C",
+            "level": 75
+          },
+          {
+            "name": "SQL",
+            "level": 80
+          },
+          {
+            "name": "C#",
+            "level": 75
+          }
+        ]
+      },
+      {
         "title": "Frontend Development",
         "skills": [
-          { "name": "HTML5", "level": 90 },
-          { "name": "CSS3/SASS", "level": 85 },
-          { "name": "JavaScript (ES6+)", "level": 90 },
-          { "name": "React.js", "level": 85 },
-          { "name": "Next.js", "level": 80 },
-          { "name": "Tailwind CSS", "level": 85 },
-          { "name": "Responsive Design", "level": 90 }
+          {
+            "name": "React.js",
+            "level": 85
+          },
+          {
+            "name": "Redux",
+            "level": 80
+          },
+          {
+            "name": "HTML5",
+            "level": 90
+          },
+          {
+            "name": "CSS3",
+            "level": 85
+          },
+          {
+            "name": "Tailwind CSS",
+            "level": 85
+          },
+          {
+            "name": "Material UI",
+            "level": 80
+          },
+          {
+            "name": "Shadcn/UI",
+            "level": 80
+          }
         ]
       },
       {
         "title": "Backend Development",
         "skills": [
-          { "name": "Node.js", "level": 80 },
-          { "name": ".NET", "level": 82 },
-          { "name": "Express.js", "level": 75 },
-          { "name": "RESTful APIs", "level": 85 },
-          { "name": "MongoDB", "level": 70 },
-          { "name": "SQL", "level": 65 },
-          { "name": "Firebase", "level": 75 }
+          {
+            "name": "Node.js",
+            "level": 85
+          },
+          {
+            "name": "Express.js",
+            "level": 80
+          },
+          {
+            "name": "Spring Boot",
+            "level": 75
+          },
+          {
+            "name": "Spring MVC",
+            "level": 70
+          },
+          {
+            "name": "RESTful APIs",
+            "level": 85
+          },
+          {
+            "name": "Microservices",
+            "level": 70
+          }
         ]
       },
       {
-        "title": "Tools & Technologies",
+        "title": "Databases & Tools",
         "skills": [
-          { "name": "Git/GitHub", "level": 85 },
-          { "name": "Postman", "level": 65 },
-          { "name": "VS Code", "level": 90 }
+          {
+            "name": "MongoDB",
+            "level": 80
+          },
+          {
+            "name": "MySQL",
+            "level": 80
+          },
+          {
+            "name": "JDBC",
+            "level": 70
+          },
+          {
+            "name": "Git/GitHub",
+            "level": 85
+          },
+          {
+            "name": "Postman",
+            "level": 75
+          }
         ]
       }
     ],
     "otherSkills": [
-      "UI/UX Design", "Responsive Design", "Performance Optimization", 
-      "Accessibility", "SEO", "Progressive Web Apps", "TypeScript",
-      "Web Animation", "Cross-Browser Compatibility", "Mobile Development", "C#"
+      "Data Structures and Algorithms",
+      "OOPs",
+      "Operating Systems",
+      "DBMS",
+      "Web Services (REST)",
+      "OAuth 2.0",
+      "JWT Authentication",
+      "BCrypt Encryption",
+      "Cloud Integration",
+      "Microservices Architecture"
     ]
   },
   "projects": [
     {
       "id": 1,
-      "title": "Expense Tracker",
-      "description": "A simple expense tracker app built with React and Tailwind CSS. It allows you to add, edit, and delete expenses, and view the total expenses.",
-      "image": "/expense-tracker.png",
-      "technologies": ["Next.js", "React", "Tailwind CSS", "Framer Motion", "Nodemailer"],
+      "title": "Job Portal",
+      "description": "Developed a scalable full-stack job portal using React.js for the frontend and Spring Boot for the backend. Implemented JWT authentication, secure login, and role-based dashboards for Job Seekers and Recruiters.",
+      "technologies": [
+        "React.js",
+        "Spring Boot",
+        "Tailwind CSS",
+        "JWT",
+        "RESTful APIs"
+      ],
       "category": "fullstack",
-      "link": "https://expense-tracker-mu-three-13.vercel.app/",
-      "sourceCode": "#"
+      "link": "https://github.com/sarojkum822/JOB_Portal"
     },
     {
       "id": 2,
-      "title": "Personal Portfolio Website",
-      "description": "A modern, responsive portfolio website built with Next.js and Tailwind CSS, featuring smooth animations and a contact form with email functionality.",
-      "image": "/portfolio.png",
-      "technologies": ["Next.js", "React", "Tailwind CSS", "Framer Motion", "Nodemailer"],
-      "category": "frontend",
-      "link": "https://abhishek-portfolio-in-nextjs.vercel.app/",
-      "sourceCode": "#"
-    },
-    {
-      "id": 3,
-      "title": "IISERVZ Website",
-      "description": "Built my firm's official website from scratch using Next.js for a fast, SEO friendly frontend.",
-      "image": "/iiservz.png",
-      "technologies": ["Next.js", "React", "Tailwind CSS", "SEO Optimization"],
-      "category": "frontend",
-      "link": "https://www.iiservz.com/",
-      "sourceCode": "#"
-    },
-    {
-      "id": 4,
-      "title": "HR2Grow Attendance API",
-      "description": "Designed and implemented an API structure in .NET 9 with MS SQL to fetch employee attendance using client IDs.",
-      "image": "/hr2grow.png",
-      "technologies": [".NET 9", "MS SQL", "REST API", "C#"],
+      "title": "Notify - A Reminder App",
+      "description": "Architected and deployed a microservices-based notification system using Node.js and Express.js. Integrated Twilio and Gmail APIs for multi-channel notifications with OAuth 2.0 authentication.",
+      "technologies": [
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Twilio API",
+        "OAuth 2.0"
+      ],
       "category": "backend",
-      "link": "#",
-      "sourceCode": "#"
-    },
-    {
-      "id": 5,
-      "title": "TaskDoc - Document Management App",
-      "description": "Full-stack MERN app with React, Redux Toolkit, Node.js, Express, and MongoDB. Features include document/task management, JWT-based auth, CRUD APIs, and file uploads via Cloudinary.",
-      "image": "/taskdoc.png",
-      "technologies": ["React", "Redux Toolkit", "Node.js", "Express", "MongoDB", "JWT", "Cloudinary"],
-      "category": "fullstack",
-      "link": "#",
-      "sourceCode": "#"
+      "link": "https://github.com/sarojkum822/-Notify"
     }
   ],
-  "roles": ["Frontend Developer", "Backend Developer", "API Tester", "Problem Solver"]
-} 
+  "roles": [
+    "Full Stack Developer",
+    "Frontend Developer",
+    "Backend Developer",
+    "API Developer"
+  ]
+}

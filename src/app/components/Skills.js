@@ -17,7 +17,7 @@ export default function Skills() {
           transition={{ duration: 0.6 }}
         >
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">My Skills</h2>
-          <div className="w-20 h-1 bg-indigo-600 mx-auto mb-8"></div>
+          <div className="w-20 h-1 bg-teal-600 mx-auto mb-8"></div>
           <p className="text-lg text-gray-700 max-w-2xl mx-auto">
             I&apos;ve developed a diverse set of skills throughout my journey as a developer.
             Here are the technologies and tools I work with.
@@ -45,7 +45,7 @@ export default function Skills() {
                     </div>
                     <div className="w-full bg-gray-200 rounded-full h-2.5">
                       <motion.div 
-                        className="bg-indigo-600 h-2.5 rounded-full" 
+                        className="bg-teal-600 h-2.5 rounded-full" 
                         style={{ width: 0 }}
                         animate={{ width: `${skill.level}%` }}
                         transition={{ duration: 1, delay: 0.2 + (skillIndex * 0.1) }}
@@ -75,7 +75,7 @@ export default function Skills() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.3, delay: index * 0.05 }}
-                whileHover={{ scale: 1.1, backgroundColor: "#EEF2FF", color: "#4F46E5" }}
+                whileHover={{ scale: 1.1, backgroundColor: "#ccfbf1", color: "#0d9488" }}
               >
                 {skill}
               </motion.span>
